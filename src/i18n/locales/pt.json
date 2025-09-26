@@ -1,0 +1,232 @@
+{
+  "navigation": {
+    "home": "Início",
+    "events": "Eventos",
+    "about": "Sobre",
+    "contact": "Contactos",
+    "login": "Entrar",
+    "logout": "Sair",
+    "register": "Registar",
+    "dashboard": "Dashboard",
+    "cart": "Carrinho",
+    "profile": "Perfil",
+    "categorias": "O que Procuras?",
+    "localization": "Onde?"
+  },
+    "settings": {
+    "setting": "Configurações",
+    "nmcompany": "INSCRIX",
+    "peventmanage": "Gestão de Eventos"
+    },
+  "common": {
+    "loading": "A carregar...",
+    "error": "Erro",
+    "success": "Sucesso",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "back": "Voltar",
+    "next": "Seguinte",
+    "previous": "Anterior",
+    "search": "Pesquisar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "date": "Data",
+    "location": "Localização",
+    "category": "Categoria",
+    "price": "Preço",
+    "free": "Gratuito",
+    "language": "Idioma"
+  },
+  "events": {
+    "title": "Eventos",
+    "featured": "Eventos em Destaque",
+    "upcoming": "Próximos Eventos",
+    "all": "Todos",
+    "sports": "Desporto",
+    "culture": "Cultura",
+    "recreational": "Lazer",
+    "educational": "Educação",
+    "addToCart": "Adicionar ao Carrinho",
+    "buyNow": "Comprar Já",
+    "register": "Inscrever",
+    "details": "Ver Detalhes",
+    "participants": "Participantes",
+    "soldOut": "Esgotado",
+    "registrationOpen": "Inscrições Abertas",
+    "registrationClosed": "Inscrições Encerradas",
+    "registrationSoon": "Inscrições em Breve",
+    "noEvents": "Nenhum evento encontrado",
+    "createEvent": "Criar Evento"
+  },
+  "cart": {
+    "title": "Carrinho de Compras",
+    "empty": "O seu carrinho está vazio",
+    "items": "itens",
+    "item": "item",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "checkout": "Finalizar Inscrição",
+    "continueExploring": "Continuar a explorar",
+    "clearCart": "Limpar Carrinho",
+    "itemRemoved": "Item removido",
+    "cartCleared": "Carrinho limpo"
+  },
+  "auth": {
+    "login": "Entrar",
+    "logout": "Sair",
+    "register": "Registar",
+    "email": "Email",
+    "password": "Palavra-passe",
+    "confirmPassword": "Confirmar palavra-passe",
+    "forgotPassword": "Esqueceu-se da palavra-passe?",
+    "noAccount": "Não tem conta?",
+    "hasAccount": "Já tem conta?",
+    "signUp": "Criar conta",
+    "signIn": "Entrar na conta"
+  },
+  "organizerSection": {
+      "title": "És organizador de eventos?",
+      "subtitle": "Junta-te à comunidade INSCRIX.",
+      "description": "Cria, divulga e gere os teus eventos desportivos com ferramentas simples, estatísticas detalhadas e total controlo sobre inscrições e pagamentos.",
+      "ctaButton": "Cria o teu evento",
+      "features": {
+        "0": {
+          "title": "Cria o teu evento com facilidade",
+          "description": "Publica o teu evento em poucos passos, com várias opções de personalização à tua disposição."
+        },
+        "1": {
+          "title": "Segurança",
+          "description": "Pagamentos simples e seguros, com múltiplas opções de pagamento disponíveis."
+        },
+        "2": {
+          "title": "Gestão Transparente",
+          "description": "Os organizadores podem gerir facilmente as inscrições, bilhetes e vendas de forma clara e eficiente."
+        },
+        "3": {
+          "title": "Validar Bilhete",
+          "description": "Faz a leitura do QR Code do bilhete através da app, de forma simples e rápida."
+        }
+      }
+    },
+  "newsletter": {
+      "title": "Já estás inscrix?",
+      "description": "A aventura começa com uma inscrição. Junta-te à comunidade INSCRIX e entra em acção.",
+      "subscribeTitle": "Subscrever Newsletter",
+      "namePlaceholder": "Nome",
+      "emailPlaceholder": "Email",
+      "termsLabel": "Confirmo que li e aceito os",
+      "termsLink": "Termos e Condições",
+      "privacyLink": "Política de Privacidade",
+      "contactAgreement": "Concordo em ser contactado pela Inscrix.",
+      "subscribeButton": "Subscrever"
+    },
+  "contactCard": {
+      "title": "Entra em contato",
+      "description": "Preenche o formulário e entraremos em contato.",
+      "namePlaceholder": "Nome",
+      "emailPlaceholder": "Email",
+      "phonePlaceholder": "Telefone",
+      "messagePlaceholder": "Mensagem",
+      "termsLabel": "Confirmo que li e aceito os",
+      "termsLink": "Termos e Condições",
+      "privacyLink": "Política de Privacidade",
+      "dataAgreement": "Concordo com a utilização dos meus dados pessoais.",
+      "submitButton": "ENVIAR"
+    },
+  "footerDescription": {
+      "text": "A INSCRIX é a plataforma para todos os tipos de eventos — desportivos, culturais, formativos ou recreativos. Inscreve-te. Participa. Organiza. Tudo num só lugar."
+    },
+  "footer2": {
+      "learnMore": "Saber mais",
+      "aboutUs": "Sobre nós",
+      "faqs": "FAQ's",
+      "contact": "Contatos",
+      "termsAndConditions": "Termos e Condições",
+      "privacyPolicy": "Política de Privacidade"
+    },
+  "contactInfo": {
+      "getInTouch": "Entrar em contato",
+      "email": "hello@inscrix.pt",
+      "phone": "+351 xxx xxx xxx"
+    },
+  "copyright": {
+      "text": "© 2025 INSCRIX.PT. Todos os direitos reservados.",
+      "madeByPrefix": "Feito por",
+      "madeByName": "BOWIE"
+    },
+  "footer": {
+    "company": "Empresa",
+    "about": "Sobre nós",
+    "contact": "Contactos",
+    "legal": "Legal",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos e Condições",
+    "support": "Apoio",
+    "faq": "FAQ",
+    "help": "Ajuda",
+    "followUs": "Siga-nos",
+    "allRightsReserved": "Todos os direitos reservados"
+  },
+  "herosec": {
+    "buttonprocurar": "Procurar",
+    "heventos": "Procurar Eventos",
+    "buttonsearch": "Procurar"
+  },
+  "hero": {
+    "title": "Descubra e Participe nos Melhores Eventos",
+    "subtitle": "A plataforma que liga pessoas através de experiências únicas",
+    "cta": "Explorar Eventos",
+    "stats": {
+      "events": "Eventos",
+      "participants": "Participantes",
+      "cities": "Cidades"
+    }
+  },
+  "eventosPage": {
+    "header": {
+      "title": "Eventos em Portugal",
+      "subtitlePart1": "Descobre experiências únicas perto de ti. Desde",
+      "subtitlePart2": "eventos desportivos",
+      "subtitlePart3": "emocionantes a",
+      "subtitlePart4": "festivais culturais",
+      "subtitlePart5": "inspiradores - encontra o teu próximo grande momento."  
+    },
+    "statistics": {
+      "totalEvents": "Eventos Disponíveis",
+      "totalParticipants": "Participantes Inscritos",
+      "availableSpots": "Vagas Disponíveis"
+    },
+    "buttons": {
+      "createEvent": "Criar o Meu Evento",
+      "exploreCategory": "Explorar por Categoria",
+      "refreshEvents": "🔄 Atualizar Eventos",
+      "createEvent2": "Criar Evento",
+      "exploreCategory2": "Explorar Categorias"
+    },
+    "filtersSection": {
+      "overlayAriaLabel": "Overlay for readability",
+      "heading": "Encontra o Evento Perfeito",
+      "subheading": "Usa os filtros para descobrir eventos que combinam contigo",
+      "searchLabel": "O que procuras?",
+      "searchPlaceholder": "Ex: maratona, fado, BTT...",
+      "categoryLabel": "Categoria",
+      "categoryPlaceholder": "Escolhe uma categoria",
+      "allCategories": "Todas as Categorias",
+      "locationLabel": "Onde?",
+      "locationPlaceholder": "Escolhe uma cidade",
+      "allLocations": "Todas as Cidades",
+      "sortLabel": "Ordenar por",
+      "sortPlaceholder": "Como ordenar?",
+      "sortDate": "Mais Próximos",
+      "sortParticipants": "Mais Populares",
+      "activeFilters": "Filtros activos:",
+      "clearAllFilters": "Limpar todos os filtros",
+      "removeSearchFilter": "Remover filtro de pesquisa",
+      "removeCategoryFilter": "Remover filtro de categoria",
+      "removeLocationFilter": "Remover filtro de localização"
+    }
+  }
+}

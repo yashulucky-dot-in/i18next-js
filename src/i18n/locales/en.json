@@ -1,0 +1,238 @@
+{
+  "navigation": {
+    "home": "Home",
+    "events": "Events",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "cart": "Cart",
+    "profile": "Profile",
+    "categorias": "What are you looking for?",
+    "localization": "Where"
+  },
+  "settings": {
+    "setting": "Settings",
+    "nmcompany": "INSCRIX",
+    "peventmanage": "Event Management"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "date": "Date",
+    "location": "Location",
+    "category": "Category",
+    "price": "Price",
+    "free": "Free",
+    "language": "Language"
+  },
+  "events": {
+    "title": "Events",
+    "featured": "Featured Events",
+    "upcoming": "Upcoming Events",
+    "all": "All",
+    "sports": "Sports",
+    "culture": "Culture",
+    "recreational": "Recreation",
+    "educational": "Education",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "register": "Register",
+    "details": "View Details",
+    "participants": "Participants",
+    "soldOut": "Sold Out",
+    "registrationOpen": "Registration Open",
+    "registrationClosed": "Registration Closed",
+    "registrationSoon": "Registration Soon",
+    "noEvents": "No events found",
+    "createEvent": "Create Event"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "items": "items",
+    "item": "item",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "checkout": "Checkout",
+    "continueExploring": "Continue exploring",
+    "clearCart": "Clear Cart",
+    "itemRemoved": "Item removed",
+    "cartCleared": "Cart cleared"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUp": "Sign up",
+    "signIn": "Sign in"
+  },
+  "organizerSection": {
+      "title": "Are you an event organizer?",
+      "subtitle": "Join the INSCRIX community.",
+      "description": "Create, promote, and manage your sports events with simple tools, detailed stats, and full control over registrations and payments.",
+      "ctaButton": "Create Your Event",
+      "features": {
+        "0": {
+          "title": "Easily Create Your Event",
+          "description": "Publish your event in a few steps, with various customization options at your disposal."
+        },
+        "1": {
+          "title": "Security",
+          "description": "Simple and secure payments, with multiple payment options available."
+        },
+        "2": {
+          "title": "Transparent Management",
+          "description": "Organizers can easily manage registrations, tickets, and sales clearly and efficiently."
+        },
+        "3": {
+          "title": "Validate Tickets",
+          "description": "Scan the ticket QR code through the app, simply and quickly."
+        }
+      }
+    },
+  "newsletter": {
+      "title": "Already INSCRIX?",
+      "description": "The adventure starts with a registration. Join the INSCRIX community and get in action.",
+      "subscribeTitle": "Subscribe to Newsletter",
+      "namePlaceholder": "Name",
+      "emailPlaceholder": "Email",
+      "termsLabel": "I confirm that I have read and accept the",
+      "termsLink": "Terms and Conditions",
+      "privacyLink": "Privacy Policy",
+      "contactAgreement": "I agree to be contacted by INSCRIX.",
+      "subscribeButton": "Subscribe"
+    },
+  "contactCard": {
+      "title": "Get in Touch",
+      "description": "Fill out the form and we will get in touch with you.",
+      "namePlaceholder": "Name",
+      "emailPlaceholder": "Email",
+      "phonePlaceholder": "Phone",
+      "messagePlaceholder": "Message",
+      "termsLabel": "I confirm that I have read and accept the",
+      "termsLink": "Terms and Conditions",
+      "privacyLink": "Privacy Policy",
+      "dataAgreement": "I agree to the use of my personal data.",
+      "submitButton": "SEND"
+    },
+  "footerDescription": {
+      "text": "INSCRIX is the platform for all types of events — sports, cultural, educational, or recreational. Sign up. Participate. Organize. All in one place."
+    },
+  "footer2": {
+      "learnMore": "Learn More",
+      "aboutUs": "About Us",
+      "faqs": "FAQs",
+      "contact": "Contact",
+      "termsAndConditions": "Terms and Conditions",
+      "privacyPolicy": "Privacy Policy"
+    },
+  "contactInfo": {
+      "getInTouch": "Get in Touch",
+      "email": "hello@inscrix.pt",
+      "phone": "+351 xxx xxx xxx"
+    },
+  "copyright": {
+      "text": "© 2025 INSCRIX.PT. All Rights Reserved.",
+      "madeByPrefix": "Made by",
+      "madeByName": "BOWIE"
+    },
+  "footer": {
+    "company": "Company",
+    "about": "About us",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "support": "Support",
+    "faq": "FAQ",
+    "help": "Help",
+    "followUs": "Follow us",
+    "allRightsReserved": "All rights reserved"
+  },
+  "herosec": {
+      "buttonprocurar": "Search",
+      "heventos": "Search Events",
+      "buttonsearch": "Search"
+    },
+  "hero": {
+    "title": "Discover and Join the Best Events",
+    "subtitle": "The platform that connects people through unique experiences",
+    "cta": "Explore Events",
+    "stats": {
+      "events": "Events",
+      "participants": "Participants",
+      "cities": "Cities"
+    }
+  },
+  "eventosPage": {
+    "header": {
+      "title": "Events in Portugal",
+      "subtitlePart1": "Discover unique experiences near you. From",
+      "subtitlePart2": "exciting sports events",
+      "subtitlePart3": "to",
+      "subtitlePart4": "inspiring cultural festivals",
+      "subtitlePart5": "find your next big moment."
+    },
+    "statistics": {
+      "totalEvents": "Available Events",
+      "totalParticipants": "Registered Participants",
+      "availableSpots": "Available Spots"
+    },
+    "buttons": {
+      "createEvent": "Create My Event",
+      "exploreCategory": "Explore by Category",
+      "refreshEvents": "🔄 Refresh Events",
+      "createEvent2": "Create Event",
+      "exploreCategory2": "Explore Categories"
+    },
+    "filtersSection": {
+      "overlayAriaLabel": "Overlay for readability",
+      "heading": "Find the Perfect Event",
+      "subheading": "Use filters to discover events that match you",
+      "searchLabel": "What are you looking for?",
+      "searchPlaceholder": "Ex: marathon, fado, mountain biking...",
+      "categoryLabel": "Category",
+      "categoryPlaceholder": "Choose a category",
+      "allCategories": "All Categories",
+      "locationLabel": "Where?",
+      "locationPlaceholder": "Choose a city",
+      "allLocations": "All Cities",
+      "sortLabel": "Sort by",
+      "sortPlaceholder": "How to sort?",
+      "sortDate": "Nearest",
+      "sortParticipants": "Most Popular",
+      "activeFilters": "Active Filters:",
+      "clearAllFilters": "Clear all filters",
+      "removeSearchFilter": "Remove search filter",
+      "removeCategoryFilter": "Remove category filter",
+      "removeLocationFilter": "Remove location filter"
+    },
+    "resultsSection": {
+      "foundSingleEvent": "We found 1 perfect event for you! 🎉",
+      "foundMultipleEvents": "We found {{count}} fantastic events! ✨",
+      "noEventsMessage": "Try adjusting the filters to discover more options",
+      "eventsOverviewMessage": "From sports activities to unique cultural experiences"
+    }
+  }
+}
